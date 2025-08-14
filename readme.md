@@ -77,4 +77,3 @@ npm run secure
 - Secure command execution patterns to prevent command injection
 - Security headers implementation with Helmet.js and Content Security Policy
 - Defensive programming principles and security-by-design methodology
-# input-validation
