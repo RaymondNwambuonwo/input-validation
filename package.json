@@ -1,0 +1,28 @@
+{
+  "name": "input-validation-lab",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "vulnerable": "node vulnerable-app.js",
+    "secure": "node secure-app.js",
+    "dev": "nodemon app.js",
+    "dev:vulnerable": "nodemon vulnerable-app.js",
+    "dev:secure": "nodemon secure-app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.1.0",
+    "sanitize-html": "^2.17.0",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
